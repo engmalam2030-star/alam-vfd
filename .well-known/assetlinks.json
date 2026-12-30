@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.alamvfd.app",
+        "sha256_cert_fingerprints": ["20:35:47:E2:B2:7C:86:C3:11:16:05:4E:A8:D1:A2:C7:A0:4B:F6:80:A4:B8:0D:03:61:95:37:31:CD:06:D4:18"]
+      }
+    }]
