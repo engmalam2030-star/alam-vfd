@@ -24,7 +24,7 @@
 
    لو غيّرت أي حاجة في الملفات، غيّر VERSION هنا وكمان build في version.json. */
 
-const VERSION = "v60";
+const VERSION = "v61";
 const CACHE_NAME = "alam-vfd-" + VERSION;
 const SHELL = "./index.html";
 const BUILD_URL = "./version.json";
